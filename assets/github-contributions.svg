@@ -17,7 +17,7 @@
 <text x="0" y="85" font-size="10" fill="#8b949e">Wed</text>
 <text x="0" y="115" font-size="10" fill="#8b949e">Fri</text>
 <rect x="42" y="30" width="12" height="12" rx="2" fill="#161b22"><title>2025-11-30: 0 contributions</title></rect>
-<rect x="42" y="45" width="12" height="12" rx="2" fill="#26a641"><title>2025-12-01: 9 contributions</title></rect>
+<rect x="42" y="45" width="12" height="12" rx="2" fill="#161b22"><title>2025-12-01: 0 contributions</title></rect>
 <rect x="42" y="60" width="12" height="12" rx="2" fill="#161b22"><title>2025-12-02: 0 contributions</title></rect>
 <rect x="42" y="75" width="12" height="12" rx="2" fill="#161b22"><title>2025-12-03: 0 contributions</title></rect>
 <rect x="42" y="90" width="12" height="12" rx="2" fill="#161b22"><title>2025-12-04: 0 contributions</title></rect>
@@ -381,7 +381,8 @@
 <rect x="807" y="105" width="12" height="12" rx="2" fill="#0e4429"><title>2026-11-27: 1 contributions</title></rect>
 <rect x="807" y="120" width="12" height="12" rx="2" fill="#0e4429"><title>2026-11-28: 1 contributions</title></rect>
 <rect x="822" y="30" width="12" height="12" rx="2" fill="#0e4429"><title>2026-11-29: 1 contributions</title></rect>
-<rect x="822" y="45" width="12" height="12" rx="2" fill="#161b22"><title>2026-11-30: 0 contributions</title></rect>
+<rect x="822" y="45" width="12" height="12" rx="2" fill="#0e4429"><title>2026-11-30: 1 contributions</title></rect>
+<rect x="822" y="60" width="12" height="12" rx="2" fill="#161b22"><title>2026-12-01: 0 contributions</title></rect>
 <text x="42" y="153" font-size="10" fill="#8b949e">Less</text>
 <rect x="70" y="143" width="12" height="12" rx="2" fill="#161b22"/>
 <rect x="85" y="143" width="12" height="12" rx="2" fill="#0e4429"/>
